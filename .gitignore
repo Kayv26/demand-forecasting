@@ -1,0 +1,7 @@
+# Raw Kaggle data (download instructions in README) and the large per-forecast output
+data/raw/
+outputs/backtest_forecasts.csv.gz
+outputs_backtest.log
+__pycache__/
+.pytest_cache/
+.venv/
